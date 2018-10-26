@@ -15,7 +15,7 @@ but also supports a generic JSON Interface to handle almost any API Queries whic
 ## Example File for ccMiner/tpruvot
 
 ```
-<Miner moa ="0.5.0" supports="NVIDIA" key="ccminer_tpruvot-2.3.0" api="" version="2.3.0" active="1">
+<Miner moa ="0.5.0" supports="NVIDIA" key="ccminer_tpruvot-2.3.0" api="ccminer" version="2.3.0" active="1">
 	<Name>CCMiner/tpruvot</Name>
 	<CommandLine>-a $ALGO -o $STRATUM -u $USER -p $PASS --api-bind=$APIPORT -d $DLISTCOMMA</CommandLine>
 	<DownloadUri>https://github.com/tpruvot/ccminer/releases/download/2.3-tpruvot/ccminer-2.3-cuda9.7z</DownloadUri>
